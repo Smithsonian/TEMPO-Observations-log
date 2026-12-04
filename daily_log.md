@@ -1,7 +1,7 @@
 # TEMPO Daily Log during Nominal Operation
 #   (10/17/2023-present)
 
-Last updated on 11/19/2026
+Last updated on 12/04/2026
 
 For Commissioning period Daily log, (6/2023-10/16/23), see [CommissioningLog](TEMPO_Daily_Log_during_Commissioning.md)
 
@@ -345,7 +345,11 @@ For acronyms, see the TEMPO [glossary](glossary.md)
 |11/05/2026| **Solar Cal WD** <br> Citilights measurements area scans (~12 s exposure) 11/5-11/11.
 |11/12/2026| **Solar Cal WD** <br> Citilights measurements area scans (~12 s exposure) 11/12-11/18.
 |11/18/2026| Scan S014 (evening twilight RADT product) not processed due to data gap.
-|11/19/2025| **Solar Cal WD** <br> Citilights measurements area scans (~12 s exposure) 11/19-11/25.
+|11/19/2026| **Solar Cal WD** <br> Citilights measurements area scans (~12 s exposure) 11/19-11/25.
+|11/23/2026| **Special Obs** 10 min. scans over Iowa 17:00Z to 21:00Z.
+|11/25/2026| **Special Obs** 10 min. scans over Iowa 15:00Z to 21:00Z. 
+|11/26/2026| **Solar Cal WD** <br> Citilights measurements area scans (~12 s exposure) 11/26-12/02.
+|12/03/2026| **Solar Cal WD** <br> Citilights measurements area scans (~12 s exposure) 12/03-12/09.
 
 
 For Current week's predicted overpass times at certain sites, see [OverPass](https://tempo.si.edu/OverpassPrediction)
